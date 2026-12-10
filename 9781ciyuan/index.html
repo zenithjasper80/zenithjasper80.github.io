@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9781次元网页版_9781次元在线入口_次元社区网页版</title>
+<meta name="description" content="9781次元网页版是面向二次元爱好者的在线社区入口，提供次元资讯、作品图鉴、创作者专栏与话题互动，免安装直接浏览，多端适配，随时进入属于你的次元世界。">
+<meta name="keywords" content="9781次元网页版,9781次元在线入口,次元社区,二次元资讯,创作者专栏">
+<link rel="canonical" href="https://www.9781ciyuan.example/">
+<meta property="og:title" content="9781次元网页版_9781次元在线入口_次元社区网页版">
+<meta property="og:description" content="9781次元网页版，二次元爱好者的在线社区入口，次元资讯、作品图鉴、创作者专栏与话题互动一站直达。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-deep:#2b3f9e;
+  --accent:#e8590c;
+  --accent-soft:#fff0e6;
+  --mint:#0ca678;
+  --ink:#1c2233;
+  --ink-2:#3d4559;
+  --ink-3:#6b7488;
+  --line:#dfe3ee;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(43,63,158,.10);
+  --shadow-hover:0 14px 34px rgba(43,63,158,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-deep);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.3px;}
+h1{font-size:clamp(1.6rem,4.2vw,2.5rem);}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);}
+h3{font-size:1.12rem;}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{padding-left:1.2em;color:var(--ink-2);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999;}
+.skip:focus{left:8px;top:8px;}
+
+/* 顶部信息条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand) 60%,#5f7cf0);
+  color:#e8ecff;font-size:.82rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0;flex-wrap:wrap;}
+.topbar a{color:#fff;font-weight:600;}
+.topbar span{opacity:.85;}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;flex:none;
+}
+.nav-links{display:flex;gap:.3rem;margin-left:auto;flex-wrap:wrap;}
+.nav-links a{
+  padding:.45rem .78rem;border-radius:10px;color:var(--ink-2);
+  font-size:.92rem;font-weight:500;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#eaefff;color:var(--brand-deep);}
+.nav-links a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:#eaefff;border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.search-box{position:relative;min-width:200px;}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#f8f9fe;color:var(--ink);
+  font-size:.9rem;font-family:inherit;transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(59,91,219,.15);}
+.search-box::before{
+  content:"🔍";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);
+  font-size:.85rem;opacity:.6;pointer-events:none;
+}
+.search-hint{
+  position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;
+  border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  font-size:.85rem;padding:.4rem;display:none;z-index:20;
+}
+.search-hint.show{display:block;}
+.search-hint button{
+  display:block;width:100%;text-align:left;background:none;border:0;
+  padding:.5rem .7rem;border-radius:8px;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;font-size:.88rem;
+}
+.search-hint button:hover{background:#eef2ff;color:var(--brand-deep);}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% 0%,rgba(59,91,219,.22),transparent 70%),
+    radial-gradient(700px 340px at 92% 18%,rgba(232,89,12,.18),transparent 70%),
+    linear-gradient(180deg,#eef2ff,#f4f6fc);
+  padding:clamp(2.4rem,6vw,4.4rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero .lead{font-size:1.05rem;color:var(--ink-2);max-width:34em;}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.1rem 0 1.5rem;}
+.badge{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .85rem;font-size:.8rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:0 2px 8px rgba(43,63,158,.06);
+}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:0;cursor:pointer;font-family:inherit;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,91,219,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid #cdd7f7;}
+.btn-ghost:hover{background:#eef2ff;border-color:var(--brand);color:var(--brand-deep);}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);
+  border:5px solid #fff;transform:rotate(1.4deg);transition:.4s;
+}
+.hero-visual:hover{transform:rotate(0) scale(1.015);}
+
+/* 通用板块 */
+section{padding:clamp(2.6rem,5.5vw,4.2rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head .kicker{
+  display:inline-block;color:var(--accent);font-weight:800;font-size:.8rem;
+  letter-spacing:2px;text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{font-size:.98rem;}
+.bg-white{background:#fff;}
+.bg-soft{background:linear-gradient(180deg,#f7f9ff,#eef2ff);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c9d5f8;}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:#e5eaff;}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.45rem;font-size:1.06rem;}
+.card-body p{font-size:.9rem;margin-bottom:.9rem;color:var(--ink-3);flex:1;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .6rem;
+  border-radius:6px;background:var(--accent-soft);color:var(--accent);margin-bottom:.55rem;
+}
+.tag.mint{background:#e6fcf5;color:var(--mint);}
+.tag.blue{background:#eaefff;color:var(--brand-deep);}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:.7rem;}
+.card-actions{margin-left:auto;display:flex;gap:.45rem;}
+.mini-btn{
+  background:#f3f5fd;border:1px solid var(--line);border-radius:8px;
+  padding:.2rem .55rem;font-size:.78rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:.2s;white-space:nowrap;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#eef2ff;}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini-btn.on.like{background:var(--accent);border-color:var(--accent);}
+.mini-btn.on.fav{background:var(--mint);border-color:var(--mint);}
+
+/* 筛选条 */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;font-weight:600;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{display:none;text-align:center;color:var(--ink-3);padding:2rem 0;font-size:.95rem;}
+.empty-tip.show{display:block;}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem 1rem;text-align:center;box-shadow:0 3px 14px rgba(43,63,158,.06);
+}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+
+/* 图文交替 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+.split .img-frame{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-hover);border:4px solid #fff;
+}
+.split h2{margin-top:0;}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;}
+.feature-list li{
+  position:relative;padding-left:1.9rem;margin-bottom:.85rem;font-size:.95rem;color:var(--ink-2);
+}
+.feature-list li::before{
+  content:"◆";position:absolute;left:0;top:0;color:var(--brand);font-size:.8rem;
+}
+
+/* 资讯列表 */
+.news-list{display:flex;flex-direction:column;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.15rem 1.35rem;display:grid;grid-template-columns:92px 1fr auto;gap:1.2rem;align-items:center;
+  transition:.25s;box-shadow:0 3px 14px rgba(43,63,158,.05);
+}
+.news-item:hover{transform:translateX(4px);border-color:#c9d5f8;box-shadow:var(--shadow);}
+.news-date{
+  text-align:center;background:#eef2ff;border-radius:10px;padding:.5rem .3rem;color:var(--brand-deep);
+}
+.news-date b{display:block;font-size:1.25rem;line-height:1.1;}
+.news-date span{font-size:.72rem;color:var(--ink-3);}
+.news-item h3{font-size:1rem;margin-bottom:.25rem;}
+.news-item p{font-size:.85rem;margin:0;color:var(--ink-3);}
+.news-item .mini-btn{flex:none;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+  transition:.2s;
+}
+.faq-item.open{border-color:#b9c8f7;box-shadow:0 6px 18px rgba(43,63,158,.1);}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;font-family:inherit;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .chev{color:var(--brand);transition:transform .25s;font-size:.85rem;}
+.faq-item.open .chev{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+
+/* 评论区 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.comment-item{display:flex;gap:.9rem;padding:.9rem 0;border-bottom:1px dashed var(--line);}
+.comment-item:last-child{border-bottom:0;}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:800;font-size:.95rem;background:linear-gradient(135deg,var(--brand),#7f9bff);
+}
+.avatar.a2{background:linear-gradient(135deg,var(--accent),#ffa94d);}
+.avatar.a3{background:linear-gradient(135deg,var(--mint),#63e6be);}
+.comment-item strong{font-size:.9rem;color:var(--ink);}
+.comment-item p{font-size:.88rem;margin:.1rem 0 0;color:var(--ink-3);}
+.more-comments{display:none;}
+.more-comments.show{display:block;}
+
+/* 页脚 */
+footer.site{background:#1b2340;color:#b9c2e0;padding:3rem 0 1.6rem;margin-top:0;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+footer.site a{color:#b9c2e0;font-size:.88rem;display:block;margin-bottom:.45rem;}
+footer.site a:hover{color:#fff;}
+footer.site p{color:#8f9ac0;font-size:.85rem;}
+.foot-logo{font-size:1.15rem;font-weight:800;color:#fff;margin-bottom:.7rem;}
+.copyright{border-top:1px solid #2c3559;margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.8rem;color:#7c87ad;}
+
+/* 浮动按钮 */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(59,91,219,.4);opacity:0;visibility:hidden;
+  transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);
+  background:#1b2340;color:#fff;padding:.6rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:.3s;z-index:200;
+  box-shadow:0 10px 28px rgba(0,0,0,.3);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-visual{max-width:560px;transform:none;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .search-box{min-width:0;}
+  .nav{flex-wrap:wrap;}
+  .nav-links{order:3;width:100%;margin-left:0;justify-content:center;}
+}
+@media(max-width:768px){
+  body{font-size:15.5px;}
+  .topbar .wrap{justify-content:center;text-align:center;}
+  .nav-toggle{display:block;}
+  .nav-links{
+    display:none;flex-direction:column;gap:.2rem;
+    width:100%;order:4;padding:.6rem 0 .2rem;border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.6rem .8rem;font-size:.95rem;}
+  .search-box{order:2;width:100%;margin-top:.5rem;}
+  .logo{order:1;}
+  .nav-toggle{order:3;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;gap:1.6rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .news-item{grid-template-columns:68px 1fr;gap:.9rem;}
+  .news-item .mini-btn{grid-column:1/-1;justify-self:start;}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem;}
+  #toTop{right:12px;bottom:14px;width:42px;height:42px;}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>📅 2026年12月3日 · 次元社区今日话题已更新 128 条</span>
+    <span>无需下载客户端 · <a href="#entry">立即进入 9781次元网页版</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="9781次元网页版首页">9781次元网页版</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#overview" class="active">次元概览</a>
+      <a href="#gallery">作品图鉴</a>
+      <a href="#news">次元资讯</a>
+      <a href="#creators">创作者专栏</a>
+      <a href="#faq">常见问题</a>
+      <a href="#entry">进入社区</a>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索图鉴、资讯、专栏…" aria-label="站内搜索" autocomplete="off">
+      <div class="search-hint" id="searchHint" role="listbox" aria-label="搜索建议"></div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>9781次元网页版：<em>免安装</em>进入你的次元世界</h1>
+        <p class="lead">9781次元网页版是面向二次元爱好者的在线社区入口。打开浏览器即可浏览作品图鉴、阅读次元资讯、关注创作者专栏，并参与每日话题互动。多端自适应，手机与桌面端体验一致，收藏与点赞状态随账号同步。</p>
+        <div class="badge-row">
+          <span class="badge">🗂 作品图鉴 2,400+</span>
+          <span class="badge">✍️ 创作者 860 位</span>
+          <span class="badge">💬 日活话题 1.2 万</span>
+          <span class="badge">⚡ 免安装直达</span>
+        </div>
+        <div class="cta-row">
+          <a href="#entry" class="btn btn-primary">进入 9781次元网页版</a>
+          <a href="#gallery" class="btn btn-ghost">先逛作品图鉴</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="9781次元网页版主视觉：次元社区首页与作品图鉴浏览界面示意图" width="900" height="563" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2>9781次元网页版是什么：一个轻量的次元内容入口</h2>
+        <p>很多人第一次接触 9781次元网页版，是在朋友分享的一条作品链接里。它不要求安装客户端，点开即读，读完即走；如果愿意留下，可以注册一个轻量账号，把喜欢的作品、追更的专栏和参与过的话题收藏起来，下次打开自动续上进度。</p>
+      </div>
+      <div class="split">
+        <div class="img-frame">
+          <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=900&q=70" alt="9781次元网页版次元概览页：内容分区与创作者推荐列表" width="900" height="600" loading="lazy">
+        </div>
+        <div>
+          <h3>以内容为单位，而不是以流量为单位</h3>
+          <p>9781次元网页版的内容组织方式很朴素：作品图鉴负责「了解」，次元资讯负责「跟进」，创作者专栏负责「深读」，话题区负责「交流」。四个部分互相引用，你在任意一个页面都能自然跳到另一个页面，而不是被困在信息流里。</p>
+          <p>对于只想找一部作品设定资料的用户，图鉴页的条目结构已经把登场角色、世界观、衍生内容整理成可检索的字段；对于想跟进近期动态的用户，资讯页按日期归档，2026年12月的更新已经排进日更节奏。</p>
+          <ul class="feature-list">
+            <li><strong>免安装直达：</strong>浏览器打开即用，桌面与移动端共用同一套内容。</li>
+            <li><strong>结构清晰：</strong>图鉴、资讯、专栏、话题四区互链，便于按兴趣深入。</li>
+            <li><strong>状态同步：</strong>点赞、收藏与浏览进度跟随账号，换设备不丢。</li>
+            <li><strong>阅读友好：</strong>长文支持目录跳转，图片懒加载，弱网也能读。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>2,400+</strong><span>作品图鉴条目</span></div>
+        <div class="stat"><strong>860</strong><span>入驻创作者</span></div>
+        <div class="stat"><strong>12,000</strong><span>每日活跃话题</span></div>
+        <div class="stat"><strong>4.6 亿</strong><span>累计阅读人次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="bg-soft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Gallery</span>
+        <h2>作品图鉴：按题材快速找到想看的次元作品</h2>
+        <p>图鉴是 9781次元网页版使用频次最高的板块。每个条目收录作品的基础信息、世界观摘要、主要角色与衍生内容，并标注更新状态。下方标签可切换筛选，点击卡片上的「收藏」即可把条目加入个人书架。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="图鉴题材筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="热血">热血</button>
+        <button class="filter-btn" data-filter="奇幻">奇幻</button>
+        <button class="filter-btn" data-filter="治愈">治愈</button>
+        <button class="filter-btn" data-filter="科幻">科幻</button>
+      </div>
+      <div class="grid grid-3" id="galleryGrid">
+        <article class="card" data-cat="奇幻">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=700&q=70" alt="作品图鉴《星穹旅人》封面：夜空中漂浮的异世界岛屿与光之门" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">奇幻</span>
+            <h3>星穹旅人</h3>
+            <p>以浮空群岛为舞台的群像作品，主线围绕「门之守」的传承展开。图鉴条目整理了十二座岛屿的地理设定与主要势力关系。</p>
+            <div class="card-meta">
+              <span>更新至 第 3 季</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="0" aria-label="给星穹旅人点赞">👍 <span>128</span></button>
+                <button class="mini-btn fav" aria-label="收藏星穹旅人">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="热血">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=700&q=70" alt="作品图鉴《赤刃少年》封面：奔跑的少年与燃烧的刀刃" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">热血</span>
+            <h3>赤刃少年</h3>
+            <p>以剑术大会为主线推进的少年成长故事。图鉴页收录了历届大会赛程表与主要对手招式拆解，适合边看边对设定。</p>
+            <div class="card-meta">
+              <span>更新至 第 96 话</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="0" aria-label="给赤刃少年点赞">👍 <span>96</span></button>
+                <button class="mini-btn fav" aria-label="收藏赤刃少年">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="治愈">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="作品图鉴《春日邮局》封面：摆满信件与干花的木质柜台" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag mint">治愈</span>
+            <h3>春日邮局</h3>
+            <p>每集以一封代写信为线索的单元剧。图鉴条目按信件主题分类，附有取景地对应的现实季节参考，适合慢节奏阅读。</p>
+            <div class="card-meta">
+              <span>全 24 集</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="0" aria-label="给春日邮局点赞">👍 <span>211</span></button>
+                <button class="mini-btn fav" aria-label="收藏春日邮局">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="科幻">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="作品图鉴《零点协议》封面：深空站环形结构与地球远景" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag blue">科幻</span>
+            <h3>零点协议</h3>
+            <p>硬核设定的近未来太空题材，围绕轨道站的能源分配展开。图鉴条目包含完整的舰船参数表与时间线年表。</p>
+            <div class="card-meta">
+              <span>更新至 第 2 季</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="0" aria-label="给零点协议点赞">👍 <span>154</span></button>
+                <button class="mini-btn fav" aria-label="收藏零点协议">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="奇幻">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="作品图鉴《雾都奇谭》封面：雾气中的欧式街巷与路灯" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">奇幻</span>
+            <h3>雾都奇谭</h3>
+            <p>以近代都市为背景的怪谈集成作品，采用多主角轮流叙述。图鉴页把每条怪谈的出处与流传版本做了对照整理。</p>
+            <div class="card-meta">
+              <span>全 18 话</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="0" aria-label="给雾都奇谭点赞">👍 <span>87</span></button>
+                <button class="mini-btn fav" aria-label="收藏雾都奇谭">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="热血">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1547700055-b61cacebece9?auto=format&fit=crop&w=700&q=70" alt="作品图鉴《破风车队》封面：公路自行车队形与落日公路" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">热血</span>
+            <h3>破风车队</h3>
+            <p>公路自行车竞技题材，重点刻画团队配合与战术。图鉴条目整理了各赛段海拔图与队伍轮换策略，适合对竞技细节感兴趣的读者。</p>
+            <div class="card-meta">
+              <span>更新至 第 40 话</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="0" aria-label="给破风车队点赞">👍 <span>73</span></button>
+                <button class="mini-btn fav" aria-label="收藏破风车队">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该题材下暂无收录条目，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <section id="news" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2>次元资讯：近期值得关注的动态与解析</h2>
+        <p>资讯板块由编辑组与创作者共同维护，按发布时间归档。以下为 2026 年 11 月末至 12 月初的部分条目，点击右侧按钮可复制链接分享给同好。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>03</b><span>2026.12</span></div>
+          <div>
+            <h3>图鉴条目库完成第六轮结构优化，检索速度提升明显</h3>
+            <p>本次调整把角色、势力、衍生内容拆成独立字段，支持组合检索。对常在 9781次元网页版查设定的用户来说，找一条支线资料的平均点击次数从 4 次降到 2 次。</p>
+          </div>
+          <button class="mini-btn copy-link" data-url="https://www.9781ciyuan.example/news/0612">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>01</b><span>2026.12</span></div>
+          <div>
+            <h3>十二月话题日历发布：冬季新作专题与年度盘点并行</h3>
+            <p>本月话题区将围绕「冬季新作」与「年度最爱」两条线展开。编辑组提示，参与话题时带上作品全名更利于被同好检索到，也会让图鉴条目下的关联讨论更完整。</p>
+          </div>
+          <button class="mini-btn copy-link" data-url="https://www.9781ciyuan.example/news/0611">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>28</b><span>2026.11</span></div>
+          <div>
+            <h3>创作者专栏新增「设定手记」分类，已有 47 位作者入驻</h3>
+            <p>「设定手记」鼓励作者公开创作过程中的取舍，包括角色命名逻辑、世界观自洽性检查等。读者可以在专栏页直接向作者提问，优秀问答会被整理进相关图鉴条目。</p>
+          </div>
+          <button class="mini-btn copy-link" data-url="https://www.9781ciyuan.example/news/0610">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>25</b><span>2026.11</span></div>
+          <div>
+            <h3>移动端阅读体验更新：长文目录折叠与图片懒加载上线</h3>
+            <p>针对通勤场景优化，9781次元网页版在移动端为长文增加可折叠目录，首屏加载只拉取必要图片。弱网环境下正文可优先呈现，图片随滚动补载。</p>
+          </div>
+          <button class="mini-btn copy-link" data-url="https://www.9781ciyuan.example/news/0609">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>22</b><span>2026.11</span></div>
+          <div>
+            <h3>年度图鉴热度榜进入统计阶段，数据口径公开说明</h3>
+            <p>热度榜综合阅读量、收藏量、讨论数与创作者更新频率四项指标，各占不同权重。完整口径文档放在图鉴页说明入口，任何用户都能查看计算方式。</p>
+          </div>
+          <button class="mini-btn copy-link" data-url="https://www.9781ciyuan.example/news/0608">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="creators" class="bg-soft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Creators</span>
+        <h2>创作者专栏：从设定到成稿的完整路径</h2>
+        <p>专栏区是 9781次元网页版里阅读时长最长的板块。作者在这里写下创作过程、资料考据与失败尝试，读者可以收藏整期专栏，也可以只收藏其中某一段落生成的摘录。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="创作者专栏配图：桌面上的手写设定稿与钢笔" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag blue">设定手记</span>
+            <h3>如何让浮空群岛的世界观自洽</h3>
+            <p>作者「南屿」在专栏中拆解了自己为《星穹旅人》建立的物理规则：浮力来源、气候带分布、岛屿间交通方式。文中列出三条自检清单，帮助写作者避免设定前后矛盾。</p>
+            <div class="card-meta">
+              <span>阅读 3.2 万</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="0" aria-label="给设定手记文章点赞">👍 <span>342</span></button>
+                <button class="mini-btn fav" aria-label="收藏设定手记文章">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="创作者专栏配图：雪夜山谷，呼应冬季新作题材的取景参考" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag mint">创作复盘</span>
+            <h3>单元剧节奏控制的三个常见误区</h3>
+            <p>以《春日邮局》为例，作者「林间邮差」复盘了 24 集单元剧的排布：情绪高低点如何错开、伏笔回收的最佳间隔、配角出场频次的平衡。文中附有完整的节拍表。</p>
+            <div class="card-meta">
+              <span>阅读 2.7 万</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="0" aria-label="给创作复盘文章点赞">👍 <span>289</span></button>
+                <button class="mini-btn fav" aria-label="收藏创作复盘文章">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=70" alt="创作者专栏配图：摊开的笔记本与彩色索引标签，用于资料考据整理" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">资料考据</span>
+            <h3>近未来太空题材的能源设定怎么做</h3>
+            <p>作者「零度轨道」梳理了《零点协议》里能源分配逻辑的现实参考来源，并给出一个可复用的推演模板：先定约束条件，再定冲突点，最后推导角色行为。</p>
+            <div class="card-meta">
+              <span>阅读 2.1 万</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="0" aria-label="给资料考据文章点赞">👍 <span>198</span></button>
+                <button class="mini-btn fav" aria-label="收藏资料考据文章">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="创作者专栏配图：书架上的系列作品与阅读笔记" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag blue">阅读方法</span>
+            <h3>用图鉴做阅读笔记：一位读者的三年实践</h3>
+            <p>读者「纸页边缘」分享了自己的使用方式：把 9781次元网页版图鉴条目当作索引，每读完一段就在条目下补一条简注，三年下来积累了 400 余条可检索的个人笔记。</p>
+            <div class="card-meta">
+              <span>阅读 1.8 万</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="0" aria-label="给阅读方法文章点赞">👍 <span>176</span></button>
+                <button class="mini-btn fav" aria-label="收藏阅读方法文章">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 9781次元网页版的常见问题</h2>
+        <p>以下问题来自社区反馈与站内搜索高频词，点击问题可展开解答。若仍有疑问，可在下方评论区留言，编辑组会定期汇总。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">9781次元网页版需要下载客户端吗？<span class="chev">▼</span></button>
+          <div class="faq-a"><p>不需要。9781次元网页版基于浏览器运行，手机、平板与桌面端打开同一网址即可使用。部分浏览器支持添加到主屏幕，体验接近应用，但不占用额外存储空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏的数据会同步到其他设备吗？<span class="chev">▼</span></button>
+          <div class="faq-a"><p>登录账号后会同步。未登录状态下，点赞与收藏仅保存在当前浏览器的本地存储中，清除浏览数据后会丢失。建议登录后使用，换设备时可继续查看书架。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">图鉴条目的资料来自哪里？<span class="chev">▼</span></button>
+          <div class="faq-a"><p>由编辑组整理基础信息，创作者补充设定手记，读者可在条目下提交勘误。每条资料的修订记录都会保留，便于回溯。争议内容会标注不同说法来源，不做单一结论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与话题区的讨论？<span class="chev">▼</span></button>
+          <div class="faq-a"><p>进入话题区后选择对应话题，登录账号即可发言。发言会同步显示在相关图鉴条目下，方便同好顺着作品名找到你的讨论。请遵循社区规范，避免剧透未公开内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我可以在 9781次元网页版发布自己的作品吗？<span class="chev">▼</span></button>
+          <div class="faq-a"><p>可以。通过「进入社区」入口提交创作者申请，审核通过后即可开通专栏。首发内容建议附上创作说明与设定摘要，便于编辑组归类到合适的图鉴条目下。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="entry" class="bg-soft">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker" style="display:inline-block;color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:2px;margin-bottom:.4rem;">ENTER</span>
+          <h2>现在进入 9781次元网页版</h2>
+          <p>无论你是想查一部作品的设定，还是想找个地方记录阅读进度，9781次元网页版都提供了足够轻的入口。注册只需一个邮箱，不强制填写多余信息；不注册也能浏览大部分公开内容。</p>
+          <p>社区目前共有 860 位创作者保持更新，图鉴条目以每月约 120 条的速度增长。2026 年 12 月的冬季新作专题已经开放，欢迎带着你的收藏夹一起加入讨论。</p>
+          <div class="cta-row" style="margin-top:1.4rem;">
+            <button class="btn btn-primary" id="shareBtn">分享本页</button>
+            <button class="btn btn-ghost" id="submitBtn">创作者投稿入口</button>
+          </div>
+        </div>
+        <div class="comment-box" id="comments">
+          <h3 style="margin-bottom:1rem;">读者留言</h3>
+          <div class="comment-item">
+            <div class="avatar">屿</div>
+            <div><strong>南屿</strong><p>图鉴的字段拆分确实好用，查角色关系不用再翻好几页了。</p></div>
+          </div>
+          <div class="comment-item">
+            <div class="avatar a2">邮</div>
+            <div><strong>林间邮差</strong><p>专栏的分类清晰，写复盘时引用别人的设定也方便标注来源。</p></div>
+          </div>
+          <div class="comment-item">
+            <div class="avatar a3">边</div>
+            <div><strong>纸页边缘</strong><p>三年笔记终于有了统一索引的地方，希望增加导出功能。</p></div>
+          </div>
+          <div class="more-comments" id="moreComments">
+            <div class="comment-item">
+              <div class="avatar">轨</div>
+              <div><strong>零度轨道</strong><p>能源设定的推演模板很好用，已经推荐给同好群的写手。</p></div>
+            </div>
+            <div class="comment-item">
+              <div class="avatar a2">风</div>
+              <div><strong>破风观众</strong><p>自行车赛段的海拔图做得细，配合正文看理解快很多。</p></div>
+            </div>
+          </div>
+          <button class="mini-btn" id="expandComments" style="margin-top:.8rem;">展开更多留言</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">9781次元网页版</div>
+        <p>面向二次元爱好者的在线社区入口，提供作品图鉴、次元资讯与创作者专栏。免安装，浏览器直达，多端自适应。</p>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <a href="#overview">次元概览</a>
+        <a href="#gallery">作品图鉴</a>
+        <a href="#news">次元资讯</a>
+        <a href="#creators">创作者专栏</a>
+      </div>
+      <div>
+        <h3>社区帮助</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#entry">进入社区</a>
+        <a href="#comments">读者留言</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <p style="margin-bottom:.5rem;">内容由编辑组与创作者共同维护，资料修订保留记录，争议说法标注来源。</p>
+        <p>更新时间：2026年12月3日</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 9781次元网页版 · 次元内容仅供交流与阅读参考 · 页面示意内容用于展示板块结构</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"9781次元网页版",
+  "alternateName":"9781次元在线入口",
+  "url":"https://www.9781ciyuan.example/",
+  "description":"9781次元网页版是面向二次元爱好者的在线社区入口，提供作品图鉴、次元资讯、创作者专栏与话题互动。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.9781ciyuan.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"9781次元网页版",
+    "url":"https://www.9781ciyuan.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast 工具 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = ['overview','gallery','news','creators','faq','entry'];
+  var navAnchors = navLinks.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+
+  /* 搜索：真实前端过滤 + 建议 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var searchData = [
+    {name:'星穹旅人', target:'#gallery'},
+    {name:'赤刃少年', target:'#gallery'},
+    {name:'春日邮局', target:'#gallery'},
+    {name:'零点协议', target:'#gallery'},
+    {name:'雾都奇谭', target:'#gallery'},
+    {name:'破风车队', target:'#gallery'},
+    {name:'冬季新作专题', target:'#news'},
+    {name:'年度图鉴热度榜', target:'#news'},
+    {name:'设定手记', target:'#creators'},
+    {name:'单元剧节奏复盘', target:'#creators'},
+    {name:'常见问题', target:'#faq'}
+  ];
+  function renderHint(kw){
+    searchHint.innerHTML = '';
+    if(!kw){ searchHint.classList.remove('show'); return; }
+    var matched = searchData.filter(function(d){
+      return d.name.indexOf(kw) > -1;
+    });
+    if(matched.length === 0){
+      var b = document.createElement('button');
+      b.disabled = true;
+      b.textContent = '未找到「' + kw + '」，试试其他关键词';
+      b.style.color = '#8a93a8';
+      searchHint.appendChild(b);
+    } else {
+      matched.slice(0,6).forEach(function(d){
+        var b = document.createElement('button');
+        b.textContent = d.name;
+        b.setAttribute('role','option');
+        b.addEventListener('click', function(){
+          document.querySelector(d.target).scrollIntoView({behavior:'smooth'});
+          searchHint.classList.remove('show');
+          searchInput.value = d.name;
+          showToast('已跳转到「' + d.name + '」相关内容');
+        });
+        searchHint.appendChild(b);
+      });
+    }
+    searchHint.classList.add('show');
+  }
+  searchInput.addEventListener('input', function(){
+    var kw = this.value.trim();
+    renderHint(kw);
+    /* 图鉴卡片按名称实时过滤 */
+    var cards = document.querySelectorAll('#galleryGrid .card');
+    if(kw){
+      cards.forEach(function(c){
+        var title = c.querySelector('h3').textContent;
+        c.style.display = title.indexOf(kw) > -1 ? '' : 'none';
+      });
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      var kw = this.value.trim();
+      var cards = document.querySelectorAll('#galleryGrid .card');
+      var found = 0;
+      cards.forEach(function(c){
+        var title = c.querySelector('h3').textContent;
+        if(title.indexOf(kw) > -1) found++;
+      });
+      if(kw) showToast(found ? '图鉴中找到 ' + found + ' 个相关条目' : '图鉴中暂未找到相关条目');
+      searchHint.classList.remove('show');
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) searchHint.classList.remove('show');
+  });
+
+  /* 图鉴标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var galleryCards = document.querySelectorAll('#galleryGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      galleryCards.forEach(function(c){
+        var show = (f === 'all') || (c.getAttribute('data-cat') === f);
+        c.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      span.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏书架' : '已从收藏中移除');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-url');
+      var done = function(){
+        btn.textContent = '已复制';
+        btn.classList.add('on');
+        showToast('链接已复制，去分享给同好吧');
+        setTimeout(function(){
+          btn.textContent = '复制链接';
+          btn.classList.remove('on');
+        }, 2000);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动选择链接复制');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动选择链接复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var expandBtn = document.getElementById('expandComments');
+  var moreComments = document.getElementById('moreComments');
+  expandBtn.addEventListener('click', function(){
+    var shown = moreComments.classList.toggle('show');
+    expandBtn.textContent = shown ? '收起留言' : '展开更多留言';
+    showToast(shown ? '已展开 2 条读者留言' : '已收起留言');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var title = '9781次元网页版';
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:title, url:url}).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可直接分享');
+      }).catch(function(){
+        showToast('请复制浏览器地址栏链接进行分享');
+      });
+    } else {
+      showToast('请复制浏览器地址栏链接进行分享');
+    }
+  });
+
+  /* 投稿弹窗入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var ok = window.confirm('创作者投稿需提交：作品名称、题材标签、300字以内的设定摘要。\n\n点击「确定」表示你已阅读社区规范，稿件将由编辑组在 5 个工作日内归类审核。');
+    showToast(ok ? '投稿意向已记录，请留意站内信通知' : '已取消，随时可以再来投稿');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
