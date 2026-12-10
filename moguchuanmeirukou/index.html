@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇传媒入口_蘑菇传媒官方导航平台_蘑菇传媒内容生态门户</title>
+<meta name="description" content="蘑菇传媒入口是蘑菇传媒官方内容导航平台，聚合影视制作、短视频孵化、品牌内容与创作者招募资讯，为合作伙伴与用户提供权威入口与生态服务。">
+<meta name="keywords" content="蘑菇传媒入口,蘑菇传媒官方导航,蘑菇传媒内容生态,影视制作,短视频孵化">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.mogumedia.example/">
+<meta property="og:title" content="蘑菇传媒入口_蘑菇传媒官方导航平台">
+<meta property="og:description" content="蘑菇传媒入口聚合影视制作、短视频孵化与品牌内容服务，提供官方内容导航与创作者生态入口。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f7d5d;
+  --brand-deep:#1f5741;
+  --brand-soft:#e8f3ee;
+  --accent:#e0a33e;
+  --ink:#1c2a25;
+  --ink-2:#4a5b54;
+  --line:#d8e3dd;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,87,65,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;color:var(--ink)}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+
+/* 顶栏 */
+.topbar{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#eaf6f0;font-size:.85rem}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+header.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand-deep);letter-spacing:1px}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;box-shadow:var(--shadow)}
+nav ul{display:flex;gap:1.3rem;list-style:none;font-size:.95rem}
+nav a{position:relative;padding:.25rem 0;color:var(--ink-2);font-weight:500}
+nav a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--brand);transition:width .25s}
+nav a:hover::after,nav a:focus-visible::after{width:100%}
+.nav-cta{background:var(--brand);color:#fff!important;padding:.55rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:transform .2s,background .2s}
+.nav-cta:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.5rem,6vw,4.5rem) 0;background:
+  radial-gradient(circle at 88% 12%,rgba(224,163,62,.22),transparent 42%),
+  radial-gradient(circle at 8% 85%,rgba(47,125,93,.20),transparent 45%),
+  linear-gradient(160deg,#eef7f2,#f9fbfa);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero .kicker{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.5px}
+.hero p.lead{margin:1rem 0 1.6rem;color:var(--ink-2);font-size:clamp(.98rem,1.4vw,1.08rem);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:all .22s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);color:var(--brand-deep)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(31,87,65,.18);position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{position:absolute;bottom:0;left:0;right:0;padding:.9rem 1.1rem;font-size:.85rem;color:#f2fbf6;background:linear-gradient(transparent,rgba(23,63,48,.85))}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.15rem,2vw,1.55rem);color:var(--brand-deep)}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .tag{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.section-head p{color:var(--ink-2);margin-top:.5rem}
+
+/* 服务卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4c8}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover figure img{transform:scale(1.04)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;gap:.5rem}
+.card-body p{font-size:.92rem;color:var(--ink-2)}
+.badge{align-self:flex-start;font-size:.72rem;font-weight:700;background:var(--brand-soft);color:var(--brand-deep);padding:.15rem .6rem;border-radius:999px}
+
+/* 生态 / 双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.split ul{list-style:none;margin-top:1rem;display:grid;gap:.7rem}
+.split li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.95rem}
+.split li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800}
+
+/* 数据条 */
+.highlight{border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#eaf6f0}
+.highlight h2{color:#fff}
+.highlight .num-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.2rem;margin-top:1.6rem}
+.highlight .num{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:1rem}
+.highlight .num b{display:block;font-size:1.6rem;color:#fff}
+.highlight .num span{font-size:.83rem;opacity:.85}
+
+/* 筛选与资讯 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.45rem 1rem;border-radius:999px;font-size:.87rem;cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;transition:box-shadow .2s,border-color .2s}
+.news-card:hover{box-shadow:var(--shadow);border-color:#bcd4c8}
+.news-card .meta{font-size:.78rem;color:var(--ink-2);display:flex;gap:.8rem;flex-wrap:wrap}
+.news-card h3{font-size:1.02rem}
+.news-card p{font-size:.9rem;color:var(--ink-2)}
+.card-actions{display:flex;gap:.7rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:all .2s}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.empty-hint{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:14px;color:var(--ink-2);font-size:.92rem;text-align:center}
+
+/* 搜索 */
+.search-bar{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-bar input{flex:1;min-width:200px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:12px;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-bar input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-status{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem;min-height:1.4em}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-item button{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-item .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-item .ans p{padding:0 1.2rem 1.1rem}
+.faq-item.open .ans{max-height:320px}
+.faq-item .icon{transition:transform .3s;color:var(--brand);font-weight:800}
+.faq-item.open .icon{transform:rotate(45deg)}
+
+/* 投稿弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(20,40,32,.55);display:none;place-items:center;padding:1.2rem;z-index:100}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:20px;padding:1.8rem;width:min(520px,100%);box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin-bottom:1rem}
+.modal label{display:block;font-size:.85rem;font-weight:600;margin:.8rem 0 .3rem}
+.modal input,.modal textarea{width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem}
+.modal textarea{min-height:96px;resize:vertical}
+.modal-actions{display:flex;justify-content:flex-end;gap:.7rem;margin-top:1.2rem}
+
+/* Footer */
+footer{background:#12241d;color:#c9dcd3;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer ul{list-style:none;display:grid;gap:.55rem;font-size:.9rem}
+footer a{color:#c9dcd3}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;opacity:.85}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.22)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:90}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:.6rem 5vw 1rem}
+  nav li{border-bottom:1px solid var(--line)}
+  nav li:last-child{border-bottom:0}
+  nav a{display:block;padding:.8rem 0}
+  .nav-cta{display:inline-block;margin-top:.6rem;text-align:center}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .topbar .container{justify-content:center;text-align:center;font-size:.78rem}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>蘑菇传媒入口 · 官方内容导航平台</span>
+    <span>内容更新：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="蘑菇传媒入口 首页">
+      <span class="logo-mark" aria-hidden="true">蘑</span>
+      蘑菇传媒入口
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">内容业务</a></li>
+        <li><a href="#ecosystem">生态矩阵</a></li>
+        <li><a href="#insights">行业观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="nav-cta" href="#join">创作者入驻</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">蘑菇传媒入口 · 一站式内容门户</span>
+          <h1 id="hero-title">蘑菇传媒入口，连接优质内容与真实创作者</h1>
+          <p class="lead">
+            蘑菇传媒入口是蘑菇传媒面向公众与合作伙伴的官方内容导航平台。围绕影视制作、短视频孵化、
+            品牌内容服务与创作者成长四大方向，我们把分散的入口、栏目与项目资源整合在同一条路径上，
+            让用户一次进入、按需抵达。这里不仅有清晰的导航结构，也有可被验证的项目信息与行业观察，
+            帮助你在内容产业快速变化的节奏里找到准确的落点。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#services">了解内容业务 →</a>
+            <a class="btn btn-ghost" href="#join">成为创作者</a>
+          </div>
+          <div class="stats" aria-label="平台核心数据">
+            <div class="stat"><b>1,280+</b><span>合作创作者</span></div>
+            <div class="stat"><b>360+</b><span>完成项目</span></div>
+            <div class="stat"><b>21</b><span>内容栏目</span></div>
+            <div class="stat"><b>6</b><span>城市工作点</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70"
+               alt="蘑菇传媒入口内容制作现场，编导团队在布置拍摄机位" loading="eager" width="900" height="675">
+          <figcaption>蘑菇传媒入口内容制作现场 · 项目组日常拍摄</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容业务 -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Content Business</span>
+        <h2 id="services-title">蘑菇传媒入口的四大内容业务</h2>
+        <p>从前期策划到成片分发，蘑菇传媒入口把内容生产拆成可以被理解、被追踪的四个环节。每个环节都设有对接人、交付规范与复盘机制，让合作方在进入平台之初就知道自己在哪一步、下一步是什么。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70"
+            alt="蘑菇传媒入口影视制作团队在片场调试摄影设备" loading="lazy" width="640" height="400"></figure>
+          <div class="card-body">
+            <span class="badge">影视制作</span>
+            <h3>剧情短片与品牌影像</h3>
+            <p>面向品牌客户与平台片单，提供剧本开发、勘景拍摄、后期调色与声音设计的完整链路。蘑菇传媒入口的做法是先把故事说清楚，再用预算可控的方式落地，避免视觉堆砌而叙事空洞。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=640&q=70"
+            alt="蘑菇传媒入口短视频团队在手机端进行竖屏内容剪辑" loading="lazy" width="640" height="400"></figure>
+          <div class="card-body">
+            <span class="badge">短视频孵化</span>
+            <h3>账号从 0 到 1 的搭建</h3>
+            <p>围绕垂类定位、选题模型与更新节奏，帮助新账号完成冷启动。蘑菇传媒入口强调内容可持续性：宁可一周三条稳定输出，也不做短期冲量后断更的账号。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=70"
+            alt="蘑菇传媒入口品牌内容团队在屏幕前分析传播数据" loading="lazy" width="640" height="400"></figure>
+          <div class="card-body">
+            <span class="badge">品牌内容</span>
+            <h3>品牌叙事与整合传播</h3>
+            <p>把品牌想说的话翻译成用户愿意看的内容。蘑菇传媒入口会先做受众与语境分析，再决定用纪录片、访谈还是系列短片承载，最后配套分发与二次剪辑方案。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=70"
+            alt="蘑菇传媒入口创作者社群在开放空间交流选题" loading="lazy" width="640" height="400"></figure>
+          <div class="card-body">
+            <span class="badge">创作者成长</span>
+            <h3>新人扶持与项目共创</h3>
+            <p>通过工作坊、选题评审与项目跟组，让有想法的新人获得真实拍摄机会。蘑菇传媒入口不设过高门槛，更看重持续产出意愿与基础审美判断。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生态矩阵 -->
+  <section id="ecosystem" aria-labelledby="eco-title">
+    <div class="container">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70"
+               alt="蘑菇传媒入口生态伙伴围桌讨论内容排期与分发策略" loading="lazy" width="900" height="720">
+        </figure>
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="tag">Ecosystem</span>
+            <h2 id="eco-title">蘑菇传媒入口如何组织内容生态</h2>
+            <p>蘑菇传媒入口不是一个单点网站，而是一张由栏目、账号、项目与线下空间组成的网络。网络里的每个节点都有明确职责，避免资源重复投入。</p>
+          </div>
+          <ul>
+            <li><strong>内容中台：</strong>统一管理选题库、素材与版权信息，减少跨团队重复沟通。</li>
+            <li><strong>账号矩阵：</strong>按垂类拆分运营，让不同受众在各自熟悉的内容场里触达平台。</li>
+            <li><strong>项目制协作：</strong>以项目为单位组合编导、摄影、剪辑与商务，交付后统一复盘。</li>
+            <li><strong>线下工作点：</strong>为驻场创作、小型放映与创作者见面提供固定场所。</li>
+            <li><strong>合作方接口：</strong>品牌、平台与机构通过单一入口发起需求，由专人分流跟进。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据高亮 -->
+  <section aria-labelledby="stats-title">
+    <div class="container">
+      <div class="highlight">
+        <h2 id="stats-title">用可追踪的数据衡量内容价值</h2>
+        <p style="max-width:44em;opacity:.92">蘑菇传媒入口在项目启动前会与合作方共同确认目标，是曝光、转化还是品牌资产沉淀。目标不同，评估口径也不同，避免用一把尺子量所有内容。</p>
+        <div class="num-grid">
+          <div class="num"><b>92%</b><span>项目按期交付率</span></div>
+          <div class="num"><b>4.7/5</b><span>合作方满意度</span></div>
+          <div class="num"><b>3.6 亿</b><span>年度内容曝光</span></div>
+          <div class="num"><b>48h</b><span>需求首次响应</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业观察 -->
+  <section id="insights" aria-labelledby="insights-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Insights</span>
+        <h2 id="insights-title">蘑菇传媒入口的行业观察与项目动态</h2>
+        <p>这里汇总蘑菇传媒入口近期的项目进展、方法论沉淀与内容趋势判断。你可以按方向筛选，也可以直接搜索关键词，快速定位到感兴趣的内容。</p>
+      </div>
+
+      <div class="search-bar">
+        <input type="search" id="insightSearch" placeholder="搜索资讯，例如：短剧、纪录片、创作者" aria-label="搜索资讯内容">
+        <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="search-status" id="searchStatus" aria-live="polite"></p>
+
+      <div class="filters" role="group" aria-label="资讯分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="影视" aria-pressed="false">影视制作</button>
+        <button class="chip" data-cat="短视频" aria-pressed="false">短视频</button>
+        <button class="chip" data-cat="品牌" aria-pressed="false">品牌内容</button>
+        <button class="chip" data-cat="创作者" aria-pressed="false">创作者</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-cat="影视" data-text="短剧 叙事 节奏 拍摄 蘑菇传媒入口">
+          <div class="meta"><span>影视制作</span><span>2026-11-28</span></div>
+          <h3>短剧集数变少之后，叙事节奏怎么调整</h3>
+          <p>蘑菇传媒入口项目组在今年多部短剧中测试了更短的单集结构，发现前 15 秒的信息密度决定了后续留存。团队建议把人物关系前置，用动作替代解释。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">36</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="短剧集数变少之后，叙事节奏怎么调整">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="短视频" data-text="竖屏 账号 冷启动 选题 蘑菇传媒入口">
+          <div class="meta"><span>短视频</span><span>2026-11-21</span></div>
+          <h3>竖屏账号冷启动，前十条内容该拍什么</h3>
+          <p>蘑菇传媒入口孵化团队给出的答案是：先拍能证明你审美与执行力的内容，而不是追热点。稳定风格比单条爆款更能带来长期关注。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">52</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="竖屏账号冷启动，前十条内容该拍什么">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="品牌" data-text="品牌 纪录片 访谈 传播 蘑菇传媒入口">
+          <div class="meta"><span>品牌内容</span><span>2026-11-14</span></div>
+          <h3>品牌纪录片为什么更适合用访谈开场</h3>
+          <p>真实人物的第一句话往往比旁白更有说服力。蘑菇传媒入口在多个品牌项目里采用访谈开场，先建立信任，再进入产品与场景，观众停留时长明显提升。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">28</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="品牌纪录片为什么更适合用访谈开场">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="创作者" data-text="新人 工作坊 跟组 机会 蘑菇传媒入口">
+          <div class="meta"><span>创作者</span><span>2026-11-06</span></div>
+          <h3>新人如何通过工作坊进入真实项目</h3>
+          <p>蘑菇传媒入口每季度开放一次工作坊，参与者会在两天内完成一个完整短片。表现出协作意识与执行力的成员，会被邀请加入后续商业项目跟组。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">41</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="新人如何通过工作坊进入真实项目">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="影视" data-text="勘景 预算 拍摄 制片 蘑菇传媒入口">
+          <div class="meta"><span>影视制作</span><span>2026-10-30</span></div>
+          <h3>勘景阶段多花的两天，省下了后期多少钱</h3>
+          <p>蘑菇传媒入口制片组的一次复盘显示，提前勘景能显著减少补拍概率。光线方向、环境噪音与电源位置，都会在成片阶段变成真实成本。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">19</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="勘景阶段多花的这两天，省下了后期多少钱">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="品牌" data-text="系列短片 品牌资产 分发 蘑菇传媒入口">
+          <div class="meta"><span>品牌内容</span><span>2026-10-22</span></div>
+          <h3>系列短片比单支大片更适合长期品牌资产</h3>
+          <p>单支大片声量集中但生命周期短，系列短片则可以持续积累。蘑菇传媒入口建议品牌预留至少三个月的内容排期，让不同主题互相补充。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-count">33</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="系列短片比单支大片更适合长期品牌资产">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">没有找到匹配的内容，换个关键词或切换分类试试。</div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于蘑菇传媒入口的常见问题</h2>
+        <p>我们把合作方与创作者最常问的问题整理在这里，若仍有疑问，可通过页脚联系方式与平台取得沟通。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">蘑菇传媒入口是做什么的？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>蘑菇传媒入口是蘑菇传媒的官方内容导航平台，集中呈现影视制作、短视频孵化、品牌内容与创作者招募等信息，帮助用户与合作方快速找到对应入口与项目说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">个人创作者如何提交入驻申请？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>可在页面底部点击“创作者入驻”按钮，填写作品链接与擅长方向。平台会在收到申请后进行评估，并以邮件方式反馈结果与后续安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">品牌合作一般需要提前多久沟通？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>建议至少提前六周。蘑菇传媒入口需要时间完成需求梳理、创意提案与排期确认，若涉及多地拍摄，建议预留更长的准备周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">平台会参与内容版权管理吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>会。蘑菇传媒入口在项目开始前确认素材授权范围，并在成片交付时同步版权说明，避免后续分发出现争议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">如何获取最新的项目排期信息？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>可关注本页“行业观察”板块，我们会在项目启动阶段同步动态。重要节点也会通过合作方邮件列表进行推送。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入驻 CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="highlight" style="background:linear-gradient(120deg,#22553f,#3a8f6b)">
+        <h2 id="join-title">把你的作品放进真实的项目流程</h2>
+        <p style="max-width:44em;opacity:.92;margin:.6rem 0 1.4rem">蘑菇传媒入口长期开放创作者投稿与项目合作申请。无论你是编导、摄影、剪辑还是策划，只要有稳定的产出意愿与清晰的作品思路，都欢迎提交。我们更关心你如何思考，而不只是你用过什么设备。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" id="openSubmit" style="background:#fff;color:var(--brand-deep)">填写投稿入口</button>
+          <a class="btn btn-ghost" href="#insights" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">查看项目动态</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.8rem"><span class="logo-mark" aria-hidden="true">蘑</span>蘑菇传媒入口</div>
+        <p style="font-size:.9rem;opacity:.85;max-width:26em">蘑菇传媒入口致力于连接优质内容与真实创作者，提供影视制作、短视频孵化、品牌内容与创作者成长服务。</p>
+      </div>
+      <div>
+        <h3>内容业务</h3>
+        <ul>
+          <li><a href="#services">影视制作</a></li>
+          <li><a href="#services">短视频孵化</a></li>
+          <li><a href="#services">品牌内容</a></li>
+          <li><a href="#services">创作者成长</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>平台信息</h3>
+        <ul>
+          <li><a href="#ecosystem">生态矩阵</a></li>
+          <li><a href="#insights">行业观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">创作者入驻</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作邮箱：hello@mogumedia.example</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li>办公地点：上海 · 杭州 · 成都</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蘑菇传媒入口 · 内容导航与品牌展示平台</span>
+      <span>本页内容为品牌介绍与行业观察，具体合作以正式沟通为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口 · 蘑菇传媒入口</h3>
+    <p>请填写基本信息与作品链接，平台会在五个工作日内给出反馈。</p>
+    <label for="subName">称呼</label>
+    <input id="subName" type="text" placeholder="你的名字或昵称">
+    <label for="subLink">作品链接</label>
+    <input id="subLink" type="text" placeholder="https://">
+    <label for="subDesc">方向说明</label>
+    <textarea id="subDesc" placeholder="简单介绍你的擅长方向与想参与的项目类型"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="closeSubmit">取消</button>
+      <button class="btn btn-primary" type="button" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.getElementById('newsGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var active = likeBtn.classList.toggle('active');
+      countEl.textContent = active ? n + 1 : n - 1;
+      likeBtn.firstChild.nodeValue = active ? '♥ 已赞 ' : '♡ 点赞 ';
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') !== 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      favBtn.classList.toggle('active', on);
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var link = location.origin + location.pathname + '#' + encodeURIComponent(copyBtn.getAttribute('data-title') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+      }else{
+        showToast('链接已生成：' + link);
+      }
+    }
+  });
+
+  /* 分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.news-card'));
+  var searchInput = document.getElementById('insightSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchStatus = document.getElementById('searchStatus');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+    searchStatus.textContent = kw
+      ? '搜索「' + searchInput.value.trim() + '」，共找到 ' + shown + ' 条相关内容。'
+      : '当前分类共 ' + shown + ' 条内容。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') applyFilter();
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('button');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('button').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var sendSubmit = document.getElementById('sendSubmit');
+
+  function openModal(){ submitModal.classList.add('show'); document.getElementById('subName').focus(); }
+  function closeModal(){ submitModal.classList.remove('show'); }
+
+  openSubmit.addEventListener('click', openModal);
+  closeSubmit.addEventListener('click', closeModal);
+  submitModal.addEventListener('click', function(e){ if(e.target === submitModal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  sendSubmit.addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var link = document.getElementById('subLink').value.trim();
+    if(!name || !link){
+      showToast('请填写称呼与作品链接');
+      return;
+    }
+    closeModal();
+    showToast('提交成功，我们会尽快与你联系');
+    document.getElementById('subName').value = '';
+    document.getElementById('subLink').value = '';
+    document.getElementById('subDesc').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蘑菇传媒入口",
+  "alternateName": "蘑菇传媒官方内容导航平台",
+  "url": "https://www.mogumedia.example/",
+  "description": "蘑菇传媒入口是蘑菇传媒官方内容导航平台，聚合影视制作、短视频孵化、品牌内容与创作者成长资讯。",
+  "foundingDate": "2019-05-16",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "上海",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://www.mogumedia.example/about"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蘑菇传媒入口",
+  "url": "https://www.mogumedia.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mogumedia.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "蘑菇传媒入口是做什么的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "蘑菇传媒入口是蘑菇传媒的官方内容导航平台，集中呈现影视制作、短视频孵化、品牌内容与创作者招募等信息。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "个人创作者如何提交入驻申请？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可在页面底部点击创作者入驻按钮，填写作品链接与擅长方向，平台评估后会以邮件方式反馈结果。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "品牌合作一般需要提前多久沟通？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议至少提前六周，蘑菇传媒入口需要完成需求梳理、创意提案与排期确认。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
